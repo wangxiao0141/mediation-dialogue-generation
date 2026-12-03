@@ -1,0 +1,23 @@
+{
+  "name": "mediation-dialogue-generation",
+  "private": true,
+  "type": "module",
+  "description": "调解对话生成：用大模型从一个种子造出多场次的调解案子和每一场的对话",
+  "scripts": {
+    "gen": "tsx forward/cli.ts",
+    "test": "tsx --test \"forward/test/*.test.ts\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "^4.0.105",
+    "@ai-sdk/openai-compatible": "^3.0.92",
+    "@anthropic-ai/claude-agent-sdk": "^0.3.329",
+    "ai": "^7.0.173",
+    "ajv": "^8.20.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

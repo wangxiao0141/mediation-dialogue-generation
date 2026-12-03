@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "一场对话里的一段：按先后排的句子。几段拼起来存成 sessions/<场次>/dialogue.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "turns"
+  ],
+  "properties": {
+    "turns": {
+      "type": "array",
+      "description": "这一段的句子，按先后排。一句是一个人一口气说的话。",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "speaker",
+          "text"
+        ],
+        "properties": {
+          "speaker": {
+            "type": "string",
+            "description": "说话人，写他的名字。"
+          },
+          "text": {
+            "type": "string",
+            "description": "他说的原话，口语，不带说话人的名字和动作描写。"
+          }
+        }
+      }
+    }
+  }
+}

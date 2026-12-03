@@ -1,0 +1,46 @@
+{
+  "sessions": [
+    {
+      "id": 1,
+      "session_type": "applicant_caucus",
+      "present_people": [0,1],
+      "background": "申请调解后，闫峰先约众诚物业的覃家豪在社区办公室见面。覃家豪带着欠费明细过来，他觉得顾静就是拖着不交。",
+      "story": "闫峰请覃家豪说明欠费明细和服务履行情况。覃家豪承认小区管理有不规范之处，但坚持大部分服务已经履行，欠费应全额支付。",
+      "new_points": [
+        {
+          "category": "fact",
+          "person": 1,
+          "text": "众诚物业承认小区管理确实不够规范"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "session_type": "respondent_caucus",
+      "present_people": [0,2],
+      "background": "闫峰随后打电话约顾静，顾静在家里接的电话，语气很冲，说已经受够了物业。",
+      "story": "闫峰听顾静讲合同到期和路灯、垃圾、绿地的问题。顾静坚持不交全部费用，但没有提出具体数额。",
+      "new_points": [
+        {
+          "category": "fact",
+          "person": 2,
+          "text": "顾静称路灯已经坏了很久没人修"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "session_type": "joint",
+      "present_people": [0,1,2],
+      "background": "约定的当天，覃家豪和顾静到社区调解室，两人都不太情愿，但还是坐下来了。",
+      "story": "闫峰主持核对欠费数额和服务问题。经过几轮讨价还价，顾静同意支付70%，众诚物业不追究余下30%，并约定由物业书面承诺整改后签订新协议。",
+      "new_points": [
+        {
+          "category": "term",
+          "person": 0,
+          "text": "众诚物业书面承诺限期整改路灯、垃圾清运和绿地问题"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "案例说明的骨架：程序把它排成案子目录里的 notes.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["summary", "issues", "sessions", "ending", "people"],
+  "properties": {
+    "summary": {
+      "type": "string",
+      "description": "什么纠纷，一句；接着按先后写每一笔钱：哪天、谁给谁、多少、经谁的账户；最后写提到的没出场的人，名字和他和谁是什么关系。"
+    },
+    "issues": {
+      "type": "array",
+      "description": "争的事，一条一件：某某说什么、凭什么；某某说什么、凭什么；为什么说不清。",
+      "minItems": 1,
+      "items": { "type": "string" }
+    },
+    "sessions": {
+      "type": "array",
+      "description": "每一场一条，按先后，不写“第几场”：哪一种、谁在，谈了什么、卡在哪、谈定什么。谈价钱的写出谁先报什么数、对方往哪边还、落在哪，谁让了什么、换来什么。",
+      "minItems": 1,
+      "maxItems": 6,
+      "items": { "type": "string" }
+    },
+    "ending": {
+      "type": "string",
+      "description": "开头写“调解成功：”或“没谈成：”。谈成的写最后的每个数，谁付、哪天之前，家里人担不担；没谈成的写哪几件有了方向、哪几件卡住、之后怎么办。"
+    },
+    "people": {
+      "type": "array",
+      "description": "出场的人：哪一场在场、会开口说话的都列上，调解员写在第一个。",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "role", "identity"],
+        "properties": {
+          "name": { "type": "string", "description": "全名。" },
+          "role": { "type": "string", "enum": ["调解员", "申请人", "被申请人"] },
+          "identity": { "type": "string", "description": "身份：他和这件事是什么关系，一句短话；替单位出面的，写上单位的全称。" }
+        }
+      }
+    }
+  }
+}

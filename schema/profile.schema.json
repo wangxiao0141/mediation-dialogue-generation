@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "场景配置：角色、场次的种类",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "scene",
+    "roles",
+    "session_types"
+  ],
+  "properties": {
+    "scene": {
+      "type": "string",
+      "description": "场景的目录名"
+    },
+    "roles": {
+      "type": "object",
+      "description": "角色：键是代码里的名字",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "label"
+        ],
+        "properties": {
+          "label": {
+            "type": "string",
+            "description": "叫法，案例说明里写的就是它"
+          },
+          "host": {
+            "type": "boolean",
+            "description": "主持的人（调解员），不算当事人"
+          }
+        }
+      }
+    },
+    "session_types": {
+      "type": "object",
+      "description": "场次的种类：键是代码里的名字，值是叫法",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

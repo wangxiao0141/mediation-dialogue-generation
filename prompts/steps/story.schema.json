@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "一场的情节：照这一场的梗概展开成回合，存成 sessions/<场次>/story.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "story"
+  ],
+  "properties": {
+    "story": {
+      "type": "string",
+      "description": "这一场怎么谈的：按先后写成回合，一行一个回合，不编号，谈到哪件事、谁怎么说、对方怎么接、落在哪。不写原话。"
+    }
+  }
+}

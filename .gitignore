@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.*
+.DS_Store
+records.sqlite*
+*.log
+
+# 以前每次调用的日志（现在都在 records.sqlite 里）、--from 作废的结果，只留在本机
+rewrites/*/_log/
+rewrites/*/_作废/
+.scratch/forward-ts/
+
+# 下载的数据集（C3RD 等），不进 git
+data/

@@ -1,0 +1,34 @@
+{
+ "借贷-到设定": {
+  "base": "104-民间借贷",
+  "files": {
+   "sessions/1/story.json": null,
+   "sessions/2/story.json": null,
+   "sessions/1/dialogue.json": null,
+   "sessions/2/dialogue.json": null
+  }
+ },
+ "借贷-到情节": {
+  "base": "104-民间借贷",
+  "files": {
+   "sessions/1/dialogue.json": null,
+   "sessions/2/dialogue.json": null
+  }
+ },
+ "借贷-只有说明": {
+  "base": "104-民间借贷",
+  "files": {
+   "setting.json": null,
+   "sessions/1/story.json": null,
+   "sessions/2/story.json": null,
+   "sessions/1/dialogue.json": null,
+   "sessions/2/dialogue.json": null
+  }
+ },
+ "借贷-断了": {
+  "base": "104-民间借贷",
+  "files": {
+   "sessions/2/dialogue.json": null
+  }
+ }
+}

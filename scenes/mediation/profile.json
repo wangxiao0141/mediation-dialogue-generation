@@ -1,0 +1,20 @@
+{
+  "scene": "mediation",
+  "roles": {
+    "mediator": {
+      "label": "调解员",
+      "host": true
+    },
+    "applicant": {
+      "label": "申请人"
+    },
+    "respondent": {
+      "label": "被申请人"
+    }
+  },
+  "session_types": {
+    "applicant_caucus": "申请人背靠背",
+    "respondent_caucus": "被申请人背靠背",
+    "joint": "面对面"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "案子的设定：案情、人物、每一场的前情和梗概，存成 setting.json。只给写情节和对话用",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "timeline",
+    "people",
+    "sessions"
+  ],
+  "properties": {
+    "timeline": {
+      "type": "string",
+      "description": "案情：来调解之前事情怎么一步一步发展的，按先后一行一件事，开头写日子。"
+    },
+    "people": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "address",
+          "speaking_style",
+          "wants"
+        ],
+        "properties": {
+          "id": {
+            "type": "integer",
+            "description": "出场的人的编号，每人一条。"
+          },
+          "address": {
+            "type": "string",
+            "description": "别人当面怎么称呼他，比如“王经理”。",
+            "maxLength": 10
+          },
+          "speaking_style": {
+            "type": "string",
+            "maxLength": 80
+          },
+          "wants": {
+            "type": "string",
+            "description": "他心里想要什么，一句话。",
+            "maxLength": 60
+          }
+        }
+      }
+    },
+    "sessions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "session_type",
+          "present_people",
+          "background",
+          "outline"
+        ],
+        "properties": {
+          "session_type": {
+            "type": "string"
+          },
+          "present_people": {
+            "type": "array",
+            "description": "这一场在场的人的编号，调解员每场都在。",
+            "minItems": 2,
+            "items": {
+              "type": "integer"
+            }
+          },
+          "background": {
+            "type": "string",
+            "description": "这一场的前情：哪天、在哪、怎么谈起来的（一通电话、在调解大厅碰上、约到调解室），在这之前刚发生了什么，各人是带着什么来的。"
+          },
+          "outline": {
+            "type": "string",
+            "description": "这一场的梗概：谈了哪几件事，谁亮出了什么，卡在哪，谁让了多少，谈定了的数是多少。几句话，不分回合。"
+          }
+        }
+      },
+      "description": "每一场，按先后排，第一条是第 1 场。"
+    }
+  }
+}
